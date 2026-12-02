@@ -1,7 +1,7 @@
 {
  "store": "so",
  "trigger": "input[name=\"c\"]",
- "logo": "https://gomagcdn.ro/domains/suplimenteoriginale.ro/files/company/logo9819.png",
+ "logo": "https://suplimenteoriginale-stack.github.io/cautare-launcher/assets/logos/so-logo-alb.png",
  "currency": "RON",
  "theme": {
   "header": "#002F34",
