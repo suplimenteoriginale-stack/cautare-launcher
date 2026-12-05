@@ -1,12 +1,16 @@
 """Indexul blogului suplimenteoriginale.ro pentru pagina /blog (stil Provitamine).
 
-  python3 build_blog.py dist/so/blog.json
+  python3 build_blog.py dist/so/blog.json [dist/so/index.json dist/so/blog-pr.json]
 
 Citeste lista de articole din paginile /blog, /blog?p=1, ... si, pentru fiecare articol,
 datele din schema BlogPosting (data, numar de cuvinte, descriere) si categoria din breadcrumb.
 Iesire: {"updated": "...", "posts": [{u, t, img, x, d, m, c, cs}]} sortat de la cel mai nou.
   u = adresa, t = titlu, img = poza, x = rezumat, d = data publicarii (YYYY-MM-DD),
   m = minute de citit, c = categoria (nume), cs = categoria (slug pentru filtrare).
+Cu indexul de produse dat, scrie si blog-pr.json pentru pagina articolului:
+  {"posts": {slug-articol: {"pr": [id produse], "kw": "Magneziu", "cat": adresa categoriei}}, "prods": {id: {...}}}
+  Produsele vin din linkurile din articol si din componentele de produse ale articolului (in ordine),
+  apoi, pana la 8, din produsele in stoc care au cuvantul cheie in nume (cele cu mai multe recenzii primele).
 Daca site-ul nu raspunde, se pastreaza indexul publicat anterior (fisierul nu se suprascrie gol).
 """
 import html
@@ -107,6 +111,10 @@ def details(p):
                 # Home, Blog, [categorii...], articol -> categoria directa a articolului
                 if len(names) >= 4:
                     cat = names[-2]
+    i = page.find('class="-g-post-content-detail"')
+    j = page.find('wordpress-articles-h', i)
+    body = page[i:j if j > 0 else None] if i > 0 else ""
+    p["_links"] = [html.unescape(x) for x in re.findall(r'href="(https://www\.suplimenteoriginale\.ro/[^"#]+)"', body)]
     p["x"] = cut(p.get("x"))
     p["d"] = d
     p["m"] = max(1, round(words / 200)) if words else 0
@@ -115,7 +123,74 @@ def details(p):
     return p
 
 
-def main(dst):
+SKIP = ("politica", "despre-noi", "livrare", "termeni", "contact", "wishlist", "retur", "cont", "cos", "blog", "anpc", "gdpr", "cookies")
+UNITS = r"(?:capsule|caps|tablete|comprimate|softgels|softgel|plicuri|gume|pastile|g|kg|ml|l|doze|portii)"
+
+
+def last_seg(u):
+    return urllib.parse.unquote(u.split("?")[0].rstrip("/").rsplit("/", 1)[-1]).lower()
+
+
+def clean_title(t):
+    t = re.sub(r"\s+\d{2}\.\d{4}\s*$", "", t or "").strip()
+    t = re.sub(r"\s+SWU?\d+\s*$", "", t).strip()
+    m = re.match(r"^(.*?,\s*\d+(?:[.,]\d+)?\s*" + UNITS + r")\b", t, re.I)
+    return (m.group(1) if m else t).strip(" ,")
+
+
+def keyword(p):
+    t = re.split(r"\s*[:|–-]\s+|\s+-\s*", p.get("t", ""))[0].strip()
+    if 0 < len(t.split()) <= 3:
+        return t[:1].upper() + t[1:].lower()
+    return p.get("c") or ""
+
+
+def norm(s):
+    return slug(s or "").replace("-", " ")
+
+
+def build_pr(posts, idx_path, dst):
+    idx = json.load(open(idx_path, encoding="utf-8"))
+    by_seg = {}
+    for x in idx:
+        by_seg.setdefault(last_seg(x["u"]), x)
+    used, out = {}, {}
+    for p in posts:
+        links = p.pop("_links", [])
+        kw = keyword(p)
+        cat = ""
+        pr, groups = [], set()
+
+        def add(x):
+            if not x or not x.get("a") or x["id"] in pr or (x.get("g") and x["g"] in groups):
+                return
+            pr.append(x["id"]); groups.add(x.get("g")); used[x["id"]] = x
+
+        for u in links:
+            seg = last_seg(u)
+            if seg.endswith(".html"):
+                add(by_seg.get(seg))
+            elif not cat and seg and "/blog/" not in u and not any(k in seg for k in SKIP) and "/produse/" not in u:
+                cat = u
+        if kw and len(pr) < 8:
+            k = norm(kw)
+            cand = [x for x in idx if x.get("a") and k and (" " + k + " ") in (" " + norm(x["t"]) + " ")]
+            cand.sort(key=lambda x: (-(x.get("rc") or 0), -(x.get("r") or 0)))
+            for x in cand:
+                if len(pr) >= 8:
+                    break
+                add(x)
+        if not cat and kw:
+            cat = BASE + "/produse?c=" + urllib.parse.quote(kw)
+        out[last_seg(p["u"])] = {"pr": pr[:8], "kw": kw, "cat": cat}
+    prods = {i: {"t": clean_title(x["t"]), "b": x.get("b", ""), "p": x.get("p"), "op": x.get("op"), "img": x.get("img", ""),
+                 "u": x["u"], "r": x.get("r") or 0, "rc": x.get("rc") or 0} for i, x in used.items()}
+    json.dump({"updated": time.strftime("%Y-%m-%d"), "posts": out, "prods": prods}, open(dst, "w", encoding="utf-8"),
+              ensure_ascii=False, separators=(",", ":"))
+    print(len(out), "articole,", len(prods), "produse ->", dst)
+
+
+def main(dst, idx_path=None, pr_dst=None):
     try:
         posts = list_posts()
         if len(posts) < 5:
@@ -128,13 +203,25 @@ def main(dst):
                 p.update({"d": "", "m": 0, "c": "", "cs": ""})
             time.sleep(0.3)
         posts.sort(key=lambda p: p.get("d") or "", reverse=True)
+        if idx_path and pr_dst:
+            try:
+                build_pr(posts, idx_path, pr_dst)
+            except Exception as e:
+                print("::warning::blog-pr.json nu s-a putut construi:", e)
+        for p in posts:
+            p.pop("_links", None)
         out = {"updated": time.strftime("%Y-%m-%d"), "posts": posts}
     except Exception as e:
         print("::warning::Blog indisponibil (", e, "), se pastreaza indexul publicat")
         out = json.loads(get(PREV))
+        if pr_dst:
+            try:
+                open(pr_dst, "w", encoding="utf-8").write(get(PREV.replace("blog.json", "blog-pr.json")))
+            except Exception as e2:
+                print("::warning::nici blog-pr.json anterior nu e disponibil:", e2)
     json.dump(out, open(dst, "w", encoding="utf-8"), ensure_ascii=False, separators=(",", ":"))
     print(len(out["posts"]), "articole ->", dst)
 
 
 if __name__ == "__main__":
-    main(sys.argv[1])
+    main(*sys.argv[1:4])

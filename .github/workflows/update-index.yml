@@ -51,7 +51,7 @@ jobs:
           python3 build/build_index.py so data/so_feed.xml dist/so/index.json
           python3 build/build_search.py so data/so_feed.xml dist/so
           python3 build/build_rt.py dist/so/index.json dist/so/rt.json
-          python3 build/build_blog.py dist/so/blog.json
+          python3 build/build_blog.py dist/so/blog.json dist/so/index.json dist/so/blog-pr.json
           if [ -f data/pv_failed ]; then
             for f in index.json search.json desc.json; do
               curl -sSf --retry 3 -o dist/pv/$f "https://suplimenteoriginale-stack.github.io/cautare-launcher/pv/$f"
