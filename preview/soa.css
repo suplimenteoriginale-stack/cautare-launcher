@@ -281,3 +281,10 @@ html body .soa-related{background:#fff;}
 html body .soa-products .soa-section-head__title,html body .soa-related .soa-section-head__title{font-weight:800!important;padding:0!important;text-align:left!important;}
 html body .soa-toc--side{max-height:calc(100vh - 520px);min-height:170px;}
 @media print{html body .soa-products,html body .soa-related{display:none!important;}}
+html body .soa-body h2 > br,html body .soa-body h3 > br{display:none;}
+html.soa-ready body,html.soa-ready body #wrapper{overflow-x:clip!important;overflow-y:visible!important;}
+html body .soa-inline-cta__all,html body .soa-mini__title,html body .soa-mini__img{text-decoration:none!important;background:transparent!important;}
+html body .soa-inline-cta .soa-btn{text-decoration:none!important;}
+@media(min-width:1024px){html body .soa-side__sticky{top:150px;}}
+html body .soa-body h2,html body .soa-body h3,html body .soa-body h4{scroll-margin-top:160px;}
+html body .soa-progress{z-index:100000;}
