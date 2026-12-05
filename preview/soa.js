@@ -353,6 +353,7 @@
     var posts = d && d.posts ? d.posts : [];
     var idx = -1;
     for(var k = 0; k < posts.length; k++){ if(isMe(posts[k].u)){ idx = k; break; } }
+    if(idx < 0){ var tk = slug(title); for(k = 0; k < posts.length; k++){ if(slug(posts[k].t) === tk){ idx = k; break; } } }
     if(idx < 0) return;
     var p = posts[idx];
     if(p.m) hero.querySelector('[data-soa-min]').textContent = p.m + ' min de citit';
