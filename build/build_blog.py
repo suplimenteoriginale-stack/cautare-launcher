@@ -66,10 +66,17 @@ def list_posts():
             x = text(body.rsplit("<a", 1)[0] if body.rstrip().endswith("<a") else body)
             x = re.sub(r"^(Sursa foto:\s*\S+\s*)?(Actualizat la:\s*\d{1,2}\s+\w+\s+\d{4}\s*)?", "", x).strip()
             x = re.sub(r"\.{3,}\s*$", "…", x)
-            posts.append({"u": url, "t": text(m.group(2)), "img": html.unescape(img.group(1)) if img else "", "x": x[:260]})
+            posts.append({"u": url, "t": text(m.group(2)), "img": html.unescape(img.group(1)) if img else "", "x": x})
         if not new:
             break
     return posts
+
+
+def cut(s, n=240):
+    s = (s or "").strip()
+    if len(s) <= n:
+        return s
+    return s[:n].rsplit(" ", 1)[0].rstrip(" ,.;:") + "…"
 
 
 def details(p):
@@ -91,7 +98,7 @@ def details(p):
                     words = 0
                 desc = text(it.get("description") or "")
                 if len(desc) > 40 and (not p.get("x") or p["x"].lower().startswith("cuprins")):
-                    p["x"] = desc[:260]
+                    p["x"] = desc
                 if not p.get("img") and isinstance(it.get("image"), str):
                     p["img"] = it["image"]
             if it.get("@type") == "BreadcrumbList":
@@ -100,6 +107,7 @@ def details(p):
                 # Home, Blog, [categorii...], articol -> categoria directa a articolului
                 if len(names) >= 4:
                     cat = names[-2]
+    p["x"] = cut(p.get("x"))
     p["d"] = d
     p["m"] = max(1, round(words / 200)) if words else 0
     p["c"] = cat
