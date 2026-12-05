@@ -110,7 +110,7 @@
     var t = e.textContent.trim();
     if(/^cuprins/i.test(t) && t.length < 40){
       var n = e.nextElementSibling;
-      if(n && /^(UL|OL)$/.test(n.tagName) && n.querySelector('a[href^="#"]')){ n.remove(); e.remove(); }
+      if(n && /^(UL|OL|NAV|DIV)$/.test(n.tagName) && n.querySelector('a[href^="#"]') && n.querySelectorAll('a').length === n.querySelectorAll('a[href^="#"]').length){ n.remove(); e.remove(); }
     }
   });
 

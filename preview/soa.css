@@ -231,7 +231,8 @@ html body .soa-cover{margin:8px 0 0!important;padding:0!important;}
 html body .soa-cover img{display:block;width:100%!important;height:auto!important;max-height:620px;aspect-ratio:16/9;object-fit:cover;border-radius:var(--soa-radius);background:var(--soa-mint-2);margin:0!important;}
 @media(max-width:639px){html body .soa-cover{margin-left:-20px!important;margin-right:-20px!important;}html body .soa-cover img{border-radius:0;aspect-ratio:4/3;}}
 html body .soa-meta__facts svg,html body .soa-trust svg,html body .soa-share__btn svg{width:16px;height:16px;}
-html body .soa-body.-g-post-content-detail{padding:0!important;margin:0!important;width:auto!important;float:none!important;}
+html body .soa-body.-g-post-content-detail{padding:0!important;margin:0!important;width:auto!important;float:none!important;font-size:17px!important;line-height:1.75!important;color:var(--soa-text)!important;}
+@media(min-width:768px){html body .soa-body.-g-post-content-detail{font-size:18px!important;}}
 html body .soa-body,html body .soa-body p,html body .soa-body li,html body .soa-body span,html body .soa-body td{font-family:inherit!important;}
 html body .soa-body p,html body .soa-body li{font-size:inherit!important;line-height:inherit!important;text-align:left!important;}
 html body .soa-body h2,html body .soa-body h3{text-align:left!important;font-family:inherit!important;}
@@ -278,5 +279,5 @@ html body .soa-card__title{font-weight:800;}
 html body .soa-card__cat{display:inline-block;margin:0 0 8px;font-size:12px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--soa-brand);}
 html body .soa-related{background:#fff;}
 html body .soa-products .soa-section-head__title,html body .soa-related .soa-section-head__title{font-weight:800!important;padding:0!important;text-align:left!important;}
-html body .soa-toc--side{max-height:calc(100vh - 600px);}
+html body .soa-toc--side{max-height:calc(100vh - 520px);min-height:170px;}
 @media print{html body .soa-products,html body .soa-related{display:none!important;}}
