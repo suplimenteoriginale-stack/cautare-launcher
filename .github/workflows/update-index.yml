@@ -64,6 +64,7 @@ jobs:
           python3 build/build_config.py pv
           python3 build/bundle.py
           mkdir -p dist/assets && cp -r assets/banners assets/logos dist/assets/ && cp src/test_so.html src/test_pv.html dist/
+          mkdir -p dist/pachete && cp pachete/[0-9]*.json dist/pachete/
       - name: Impacheteaza sursa (exact versiunea publicata)
         run: |
           T=$(TZ=Europe/Bucharest date '+%Y-%m-%d %H:%M')
