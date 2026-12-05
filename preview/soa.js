@@ -214,8 +214,11 @@
   var toc = [];
   h2s = Array.prototype.slice.call(body.querySelectorAll('h2')).filter(function(h){ return !h.closest('.soa-sources') && h.textContent.trim(); });
   h2s.forEach(function(h, k){
-    if(!h.id) h.id = 's' + (k + 1) + '-' + slug(h.textContent).slice(0, 60);
-    toc.push({id: h.id, t: h.textContent.trim()});
+    var ic = h.querySelector('.soa-h-icon'), t = h.textContent;
+    if(ic) t = t.replace(ic.textContent, '');
+    t = t.trim();
+    if(!h.id) h.id = 's' + (k + 1) + '-' + slug(t).slice(0, 60);
+    toc.push({id: h.id, t: t});
   });
   function tocList(){
     return '<ol class="soa-toc__list">' + toc.map(function(x, k){
