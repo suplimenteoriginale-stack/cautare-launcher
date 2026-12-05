@@ -251,6 +251,7 @@ html body .soa-btn{color:#002f34!important;}
 html body .soa-mbar .soa-mbar__kicker{color:var(--soa-yellow);}
 html body .soa-mbar{background:var(--soa-brand-ink);}
 html body .soa-mbar{z-index:2147483000;}
+@media(max-width:1023px){html body .soa-mbar{right:60px;}}
 /* carduri produs */
 html body .soa-pgrid{list-style:none;margin:0;padding:0;display:grid;gap:14px;grid-template-columns:repeat(2,minmax(0,1fr));}
 @media(min-width:768px){html body .soa-pgrid{grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;}}
@@ -284,6 +285,7 @@ html body .soa-toc--side{max-height:calc(100vh - 520px);min-height:170px;}
 html body .soa-body h2 > br,html body .soa-body h3 > br{display:none;}
 html.soa-ready body,html.soa-ready body #wrapper{overflow-x:clip!important;overflow-y:visible!important;}
 html body .soa-inline-cta__all,html body .soa-mini__title,html body .soa-mini__img{text-decoration:none!important;background:transparent!important;}
+html body .soa-inline-cta__all{color:#007a80!important;}
 html body .soa-inline-cta .soa-btn{text-decoration:none!important;}
 @media(min-width:1024px){html body .soa-side__sticky{top:150px;}}
 html body .soa-body h2,html body .soa-body h3,html body .soa-body h4{scroll-margin-top:160px;}

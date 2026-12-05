@@ -322,9 +322,11 @@
     return '<li class="soa-mini"><a href="' + esc(x.u) + '" class="soa-mini__img">' + imgH(x, 120) + '</a><div class="soa-mini__info"><span class="soa-mini__vendor">' + esc(x.b) + '</span>' +
       '<a href="' + esc(x.u) + '" class="soa-mini__title">' + esc(x.t) + '</a>' + priceH(x) + '</div><a href="' + esc(x.u) + '" class="soa-btn soa-btn--sm">Vezi produsul</a></li>';
   }
-  var me = lastSeg(url);
+  var me = lastSeg(url), meK = slug(me);
+  function isMe(u){ var x = lastSeg(u); return x === me || slug(x) === meK; }
   getJSON('blog-pr.json', function(d){
     var info2 = d && d.posts && d.posts[me];
+    if(!info2 && d && d.posts){ for(var pk in d.posts){ if(isMe(pk)){ info2 = d.posts[pk]; break; } } }
     var list = info2 ? (info2.pr || []).map(function(id){ return d.prods[id]; }).filter(Boolean) : [];
     if(!list.length){ prods.remove(); sideCard.remove(); mbar.remove(); return; }
     var kw = info2.kw || 'pentru tine', cat = info2.cat || '/suplimente-a-la-z';
@@ -350,7 +352,7 @@
   getJSON('blog.json', function(d){
     var posts = d && d.posts ? d.posts : [];
     var idx = -1;
-    for(var k = 0; k < posts.length; k++){ if(lastSeg(posts[k].u) === me){ idx = k; break; } }
+    for(var k = 0; k < posts.length; k++){ if(isMe(posts[k].u)){ idx = k; break; } }
     if(idx < 0) return;
     var p = posts[idx];
     if(p.m) hero.querySelector('[data-soa-min]').textContent = p.m + ' min de citit';
