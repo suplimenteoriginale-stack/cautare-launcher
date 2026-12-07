@@ -135,6 +135,10 @@
 "v": 5.0,
 "n": 2
 },
+"artichoke-extract-swanson": {
+"v": 5.0,
+"n": 1
+},
 "ashwagandha-extract-450mg-now-foods-90-capsule": {
 "v": 5.0,
 "n": 6
@@ -217,7 +221,7 @@
 },
 "berberine-ostrovit": {
 "v": 5.0,
-"n": 4
+"n": 7
 },
 "berberine-plus-with-bitter-melon-milk-thistle-swanson": {
 "v": 5.0,
@@ -238,6 +242,10 @@
 "beta-carotene-swanson": {
 "v": 5.0,
 "n": 2
+},
+"beta-sitosterol-320-mg-swanson": {
+"v": 5.0,
+"n": 1
 },
 "beta-sitosterol-plant-sterols-now-foods": {
 "v": 5.0,
@@ -288,8 +296,8 @@
 "n": 8
 },
 "boost-b12-oral-spray-betteryou": {
-"v": 5.0,
-"n": 5
+"v": 4.83,
+"n": 6
 },
 "boron-from-albion-boroganic-glycine-6mg-swanson": {
 "v": 5.0,
@@ -415,6 +423,10 @@
 "v": 5.0,
 "n": 7
 },
+"chromium-picolinate-200-mcg-ostrovit-200-tablete": {
+"v": 5.0,
+"n": 2
+},
 "chromium-picolinate-200mcg-swanson": {
 "v": 5.0,
 "n": 16
@@ -440,8 +452,8 @@
 "n": 6
 },
 "clinical-strength-ocu-support-now-foods": {
-"v": 5.0,
-"n": 1
+"v": 4.5,
+"n": 2
 },
 "cod-liver-oil-1000mg-now-foods": {
 "v": 5.0,
@@ -515,6 +527,10 @@
 "v": 5.0,
 "n": 1
 },
+"creatine-3000-applied-nutrition": {
+"v": 5.0,
+"n": 1
+},
 "creatine-capsules-life-extension": {
 "v": 5.0,
 "n": 1
@@ -537,7 +553,7 @@
 },
 "cystone-tractul-urinar-himalaya": {
 "v": 4.97,
-"n": 114
+"n": 118
 },
 "d-mannose-700mg-swanson": {
 "v": 5.0,
@@ -845,7 +861,7 @@
 },
 "hair-skin-nails-swanson": {
 "v": 5.0,
-"n": 8
+"n": 9
 },
 "herbal-urinary-care-swanson": {
 "v": 5.0,
@@ -887,6 +903,10 @@
 "v": 5.0,
 "n": 8
 },
+"inositol-osavi": {
+"v": 5.0,
+"n": 1
+},
 "iron-citrate-swanson": {
 "v": 5.0,
 "n": 2
@@ -905,7 +925,7 @@
 },
 "jarro-dophilus-plus-fos-jarrow-formulas": {
 "v": 5.0,
-"n": 46
+"n": 47
 },
 "kelp-iodine-source-swanson": {
 "v": 5.0,
@@ -1017,7 +1037,7 @@
 },
 "leg-vein-essentials-swanson": {
 "v": 5.0,
-"n": 8
+"n": 9
 },
 "lemon-balm-500mg-swanson": {
 "v": 5.0,
@@ -1037,7 +1057,7 @@
 },
 "liv52-hepatoprotector-himalaya": {
 "v": 4.98,
-"n": 89
+"n": 92
 },
 "liv52ds-himalaya": {
 "v": 5.0,
@@ -1125,11 +1145,11 @@
 },
 "magnesium-glycinate-now-foods": {
 "v": 5.0,
-"n": 2
+"n": 3
 },
 "magnesium-glycinate-ostrovit": {
 "v": 5.0,
-"n": 2
+"n": 3
 },
 "magnesium-lysinate-glycinate-doctors-best": {
 "v": 5.0,
@@ -1153,7 +1173,7 @@
 },
 "magnesium-potassium-b6-ostrovit-60-tablete": {
 "v": 5.0,
-"n": 1
+"n": 4
 },
 "magtein-magnesium-threonate-now-foods": {
 "v": 5.0,
@@ -1162,6 +1182,10 @@
 "mangosteen-500mg-swanson": {
 "v": 5.0,
 "n": 8
+},
+"mannose-cranberry-now-foods": {
+"v": 5.0,
+"n": 1
 },
 "marine-collagen-peptides-swanson": {
 "v": 5.0,
@@ -1309,7 +1333,7 @@
 },
 "nac-n-acetyl-cysteine-natural-factors": {
 "v": 5.0,
-"n": 1
+"n": 2
 },
 "nad-cell-regenerator-300-mg-life-extension-30-capsule": {
 "v": 5.0,
@@ -1357,7 +1381,7 @@
 },
 "neuro-optimizer-jarrow-formulas": {
 "v": 5.0,
-"n": 269
+"n": 270
 },
 "niacin-vitamina-b3-swanson": {
 "v": 5.0,
@@ -1415,9 +1439,13 @@
 "v": 5.0,
 "n": 1
 },
+"optimized-folate-l-methylfolate-8500-mcg-life-extension-30-tablete": {
+"v": 5.0,
+"n": 1
+},
 "optizinc-now-foods": {
 "v": 5.0,
-"n": 7
+"n": 8
 },
 "oral-probiotic-formula-swanson": {
 "v": 5.0,
@@ -1490,6 +1518,10 @@
 "plant-enzymes-now-foods": {
 "v": 5.0,
 "n": 8
+},
+"potassium-chloride-powder-now-foods": {
+"v": 5.0,
+"n": 1
 },
 "potassium-citrate-99mg-now-foods": {
 "v": 5.0,
@@ -1617,7 +1649,7 @@
 },
 "rumalaya-gel-himalaya": {
 "v": 5.0,
-"n": 2
+"n": 3
 },
 "rutin-vitamina-p-450mg-now-foods": {
 "v": 5.0,
@@ -1664,6 +1696,10 @@
 "n": 13
 },
 "selenium-seleniu-200mcg-now-foods-90-capsule": {
+"v": 5.0,
+"n": 1
+},
+"selenoexcell®-selenium-200-mcg-swanson-60-capsule-swu086": {
 "v": 5.0,
 "n": 1
 },
@@ -1754,6 +1790,10 @@
 "super-enzymes": {
 "v": 5.0,
 "n": 20
+},
+"super-enzymes-enzime-digestive-cu-spectru-larg-now-foods-180-capsule": {
+"v": 5.0,
+"n": 1
 },
 "super-omega-3-plus-life-extension": {
 "v": 5.0,
@@ -1852,8 +1892,8 @@
 "n": 13
 },
 "triple-magnesium-complex-400mg-swanson": {
-"v": 4.97,
-"n": 30
+"v": 4.94,
+"n": 32
 },
 "triple-magnesium-complex-400mg-swanson-100-capsule-sw808-copy": {
 "v": 5.0,
@@ -1916,8 +1956,8 @@
 "n": 9
 },
 "uc-2-collagen-type-2-with-hyaluronic-acid-osavi": {
-"v": 3.0,
-"n": 1
+"v": 4.0,
+"n": 2
 },
 "ulcetrol-with-pepzin-gi-mastic-gum-now-foods": {
 "v": 4.5,
@@ -1945,7 +1985,7 @@
 },
 "ultra-omega-3-now-foods": {
 "v": 5.0,
-"n": 6
+"n": 7
 },
 "ultra-omega-3d-with-vitamin-d3-now-foods": {
 "v": 5.0,
@@ -1968,6 +2008,10 @@
 "n": 2
 },
 "vitamin-a-swanson": {
+"v": 5.0,
+"n": 1
+},
+"vitamin-b-complex-ostrovit": {
 "v": 5.0,
 "n": 1
 },
@@ -1999,9 +2043,13 @@
 "v": 5.0,
 "n": 1
 },
+"vitamin-c-1000-mg-ostrovit-120-capsule": {
+"v": 5.0,
+"n": 1
+},
 "vitamin-c-1000mg-ostrovit": {
 "v": 5.0,
-"n": 3
+"n": 4
 },
 "vitamin-c-1000mg-with-rose-hips-swanson": {
 "v": 5.0,
@@ -2020,8 +2068,12 @@
 "n": 1
 },
 "vitamin-d3-4000-iu-k2-100-mcg-ostrovit-100-tablete": {
-"v": 4.5,
-"n": 4
+"v": 4.6,
+"n": 5
+},
+"vitamin-d3-k2-4000-iu-150-mcg-osavi-60-softgels": {
+"v": 5.0,
+"n": 2
 },
 "vitamin-d3-k2-calcium-ostrovit-90-tablete": {
 "v": 5.0,
@@ -2033,7 +2085,7 @@
 },
 "vitamin-d3-k2-kids-oral-spray-betteryou": {
 "v": 5.0,
-"n": 3
+"n": 4
 },
 "vitamin-d3-k2-softgels-ostrovit": {
 "v": 5.0,
@@ -2077,7 +2129,7 @@
 },
 "vitamina-b12-hydroxycobalamin-swanson": {
 "v": 5.0,
-"n": 1
+"n": 2
 },
 "vitamina-b12-metilcobalamina-1000-mcg-nutricost-120-capsule": {
 "v": 4.0,
@@ -2097,7 +2149,7 @@
 },
 "vitamina-d-3-5000-iu-swanson-250-softgels-sw1371": {
 "v": 5.0,
-"n": 25
+"n": 26
 },
 "vitamina-d3": {
 "v": 5.0,
@@ -2157,7 +2209,7 @@
 },
 "zinc-50mg-now-foods": {
 "v": 5.0,
-"n": 11
+"n": 12
 },
 "zinc-balance-jarrow-formulas": {
 "v": 5.0,
