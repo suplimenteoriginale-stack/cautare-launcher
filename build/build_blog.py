@@ -138,10 +138,17 @@ def clean_title(t):
     return (m.group(1) if m else t).strip(" ,")
 
 
+ACRONIME = {"MSM", "NAC", "CLA", "GABA", "DHA", "EPA", "DIM", "PQQ", "MCT", "HMB", "BCAA", "DHEA", "ALA", "ZMA", "HTP", "5-HTP"}
+
+
 def keyword(p):
     t = re.split(r"\s*[:|–-]\s+|\s+-\s*", p.get("t", ""))[0].strip()
     if 0 < len(t.split()) <= 3:
-        return t[:1].upper() + t[1:].lower()
+        # titlurile noi pastreaza scrierea (Vitamina C, MSM); titlurile vechi, scrise cu majuscule,
+        # trec la litere mici, mai putin codurile (C, D3, B12, Q10)
+        if t.isupper():
+            t = " ".join(w if len(w) == 1 or w in ACRONIME or any(ch.isdigit() for ch in w) else w.lower() for w in t.split())
+        return t[:1].upper() + t[1:]
     return p.get("c") or ""
 
 
