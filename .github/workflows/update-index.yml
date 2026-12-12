@@ -3,6 +3,11 @@ on:
   schedule:
     - cron: "17 * * * *"   # la fiecare ora (produse noi); stocul vine din worker la 2-4 minute
   workflow_dispatch:
+    inputs:
+      articol:
+        description: "Adresa unui articol nou de pe blogul SO (optional; apare imediat, fara sa astepte cache-ul /blog)"
+        required: false
+        default: ""
   push:
     branches: [main]
 permissions:
@@ -45,6 +50,8 @@ jobs:
               open("data/pv_failed", "w").write(str(e))
           E
       - name: Construieste indexul
+        env:
+          BLOG_EXTRA: ${{ github.event.inputs.articol }}
         run: |
           pip install -q snowballstemmer
           mkdir -p dist/so dist/pv
