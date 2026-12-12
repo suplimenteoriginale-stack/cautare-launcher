@@ -12,9 +12,18 @@ Cu indexul de produse dat, scrie si blog-pr.json pentru pagina articolului:
   Produsele vin din linkurile din articol si din componentele de produse ale articolului (in ordine),
   apoi, pana la 8, din produsele in stoc care au cuvantul cheie in nume (cele cu mai multe recenzii primele).
 Daca site-ul nu raspunde, se pastreaza indexul publicat anterior (fisierul nu se suprascrie gol).
+
+Articolele noi: Gomag tine pagina /blog in cache pana la ~3 ore dupa publicare, in timp ce
+pagina articolului raspunde imediat si sitemap_blog.xml se actualizeaza in ~20 de minute.
+De aceea, pe langa /blog, se citesc si:
+  - sitemap_blog.xml (articolele publice care lipsesc inca din /blog);
+  - variabila BLOG_EXTRA (adrese de articole date manual, separate prin spatiu sau virgula;
+    workflow-ul o completeaza din campul „articol” de la Run workflow).
+Pentru acestea titlul, poza si rezumatul se iau direct din pagina articolului.
 """
 import html
 import json
+import os
 import re
 import sys
 import time
@@ -73,6 +82,56 @@ def list_posts():
             posts.append({"u": url, "t": text(m.group(2)), "img": html.unescape(img.group(1)) if img else "", "x": x})
         if not new:
             break
+    return posts
+
+
+def same(u):
+    return urllib.parse.unquote(html.unescape(u or "")).split("?")[0].split("#")[0].rstrip("/").lower()
+
+
+def from_page(url):
+    """Un articol care nu apare (inca) in /blog: datele vin din pagina lui."""
+    page = get(url)
+    def meta(prop):
+        m = re.search(r'<meta[^>]+property="' + prop + r'"[^>]+content="([^"]*)"', page)
+        return html.unescape(m.group(1)) if m else ""
+    h1 = re.search(r'<h1[^>]*class="blog-title"[^>]*>(.*?)</h1>', page, re.S)
+    t = text(h1.group(1)) if h1 else re.sub(r"\s+-\s+Suplimenteoriginale\.ro\s*$", "", meta("og:title"))
+    i = page.find('class="-g-post-content-detail"')
+    body = page[i:i + 20000] if i > 0 else ""
+    body = re.sub(r"<style.*?</style>", " ", body, flags=re.S)
+    x = text(body.split(">", 1)[1] if ">" in body else body)
+    x = re.sub(r"^(Sursa foto:\s*\S+\s*)?(Actualizat la:\s*\d{1,2}\s+\w+\s+\d{4}\s*)?", "", x).strip()
+    if not t:
+        raise RuntimeError("pagina fara titlu")
+    return {"u": url, "t": t, "img": meta("og:image"), "x": x[:400]}
+
+
+def extra_urls():
+    urls = []
+    for u in re.split(r"[\s,]+", os.environ.get("BLOG_EXTRA", "")):
+        if u.startswith(BASE + "/blog/") and u.endswith(".html"):
+            urls.append(u)
+    try:
+        sm = get(BASE + "/sitemap_blog.xml")
+        urls += [html.unescape(u) for u in re.findall(r"<loc>\s*([^<\s]+)\s*</loc>", sm)
+                 if re.search(r"/blog/[^/]+\.html$", u) and "/en/" not in u]
+    except Exception as e:
+        print("::warning::sitemap_blog.xml indisponibil:", e)
+    return urls
+
+
+def add_missing(posts):
+    have = {same(p["u"]) for p in posts}
+    for u in extra_urls():
+        if same(u) in have:
+            continue
+        have.add(same(u))
+        try:
+            posts.append(from_page(u))
+            print("articol adaugat din afara /blog:", u)
+        except Exception as e:
+            print("::warning::", u, "nu s-a putut citi:", e)
     return posts
 
 
@@ -202,6 +261,7 @@ def main(dst, idx_path=None, pr_dst=None):
         posts = list_posts()
         if len(posts) < 5:
             raise RuntimeError("prea putine articole: %d" % len(posts))
+        add_missing(posts)
         for p in posts:
             try:
                 details(p)
