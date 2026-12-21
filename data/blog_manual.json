@@ -1,0 +1,52 @@
+{
+ "nota": "Articole adaugate de rutina care publica pe blog (din Chrome, care trece de Cloudflare). build_blog.py le pune in blog.json / blog-pr.json si cand /blog da 403 sau e inca in cache. Cel mai nou primul.",
+ "posts": [
+  {
+   "u": "https://www.suplimenteoriginale.ro/blog/somn-si-stres-6-suplimente-comparate-cum-le-alegi.html",
+   "t": "Somn și stres: 6 suplimente comparate și cum le alegi",
+   "img": "https://gomagcdn.ro/domains/suplimenteoriginale.ro/files/files/somn-si-stres-6-suplimente-comparate-cum-le-alegi.jpg",
+   "x": "Cele mai căutate suplimente pentru somn și stres sunt magneziul, melatonina, ashwagandha, L-teanina, valeriana și roinița. Doar magneziul și melatonina au afirmații de sănătate autorizate în Uniunea Europeană, iar la melatonină afirmația se referă la 1 mg luat aproape de ora de culcare. Am comparat 6 produse de pe site, cu doze,…",
+   "d": "2026-12-21",
+   "m": 13,
+   "c": "Somn, Stres, Anxietate",
+   "links": [
+    "https://www.suplimenteoriginale.ro/somn-stres-anxietate",
+    "https://www.suplimenteoriginale.ro/blog/magneziu-beneficii-doza-cand-se-ia-contraindicatii.html",
+    "https://www.suplimenteoriginale.ro/blog/vitamina-b12-beneficii-doza-cand-se-ia-contraindicatii.html",
+    "https://www.suplimenteoriginale.ro/magnesium-taurate-swanson.html",
+    "https://www.suplimenteoriginale.ro/melatonin-3mg-swanson.html",
+    "https://www.suplimenteoriginale.ro/ashwagandha-ultimate-ksm-66-swanson.html",
+    "https://www.suplimenteoriginale.ro/suntheanine-theanine-swanson.html",
+    "https://www.suplimenteoriginale.ro/valerian-root-500mg-now-foods.html",
+    "https://www.suplimenteoriginale.ro/lemon-balm-500mg-swanson.html",
+    "https://www.suplimenteoriginale.ro/somn-stres-anxietate",
+    "https://www.suplimenteoriginale.ro/melatonina",
+    "https://www.suplimenteoriginale.ro/magneziu",
+    "https://www.suplimenteoriginale.ro/ashwaganda",
+    "https://www.suplimenteoriginale.ro/valeriana"
+   ]
+  },
+  {
+   "u": "https://www.suplimenteoriginale.ro/blog/omega-3-beneficii-doza-cand-se-ia-contraindicatii.html",
+   "t": "Omega 3: beneficii, doză, când se ia și contraindicații",
+   "img": "https://gomagcdn.ro/domains/suplimenteoriginale.ro/files/files/omega-3-beneficii-doza-cand-se-ia-contraindicatii.jpg",
+   "x": "Omega 3 este o familie de acizi grași polinesaturați pe care organismul nu îi poate produce în cantitate suficientă, așa că îi primim din alimente sau din suplimente cu omega 3 . Pentru adulți, EFSA consideră adecvat un aport de 250 mg de EPA și DHA pe zi, iar suplimentele cu până la 5 g de EPA și DHA pe zi nu ridică…",
+   "d": "2026-12-19",
+   "m": 14,
+   "c": "Acizi Grasi Esentiali",
+   "links": [
+    "https://www.suplimenteoriginale.ro/omega-3",
+    "https://www.suplimenteoriginale.ro/blog/vitamina-b12-beneficii-doza-cand-se-ia-contraindicatii.html",
+    "https://www.suplimenteoriginale.ro/omega-3",
+    "https://www.suplimenteoriginale.ro/omega-3-now-foods.html",
+    "https://www.suplimenteoriginale.ro/ultra-omega-3-now-foods.html",
+    "https://www.suplimenteoriginale.ro/dha-500-omega-3-now-foods.html",
+    "https://www.suplimenteoriginale.ro/ultimate-omega-nordic-naturals.html",
+    "https://www.suplimenteoriginale.ro/algae-omega-nordic-naturals.html",
+    "https://www.suplimenteoriginale.ro/acizi-grasi-esentiali",
+    "https://www.suplimenteoriginale.ro/blog/vitamina-d-beneficii-doza-cand-se-ia-contraindicatii.html",
+    "https://www.suplimenteoriginale.ro/omega-3"
+   ]
+  }
+ ]
+}
