@@ -327,6 +327,10 @@
 "v": 5.0,
 "n": 7
 },
+"b-complex-with-choline-inositol-osavi-60-capsule": {
+"v": 5.0,
+"n": 1
+},
 "b12-liposomal-spray-now-foods": {
 "v": 4.5,
 "n": 2
@@ -377,7 +381,7 @@
 },
 "berberine-ostrovit": {
 "v": 5.0,
-"n": 8
+"n": 11
 },
 "berberine-plus-with-bitter-melon-milk-thistle-swanson": {
 "v": 5.0,
@@ -452,6 +456,10 @@
 "n": 6
 },
 "biotin-vitamina-h-sau-b7-5000-mcg-now-foods-60-capsule": {
+"v": 5.0,
+"n": 6
+},
+"biotina-plus-zinc-seleniu-si-acid-folic-ostrovit-100-tablete": {
 "v": 5.0,
 "n": 6
 },
@@ -2041,7 +2049,7 @@
 },
 "magnesium-glycinate-ostrovit": {
 "v": 5.0,
-"n": 4
+"n": 7
 },
 "magnesium-lysinate-glycinate-doctors-best": {
 "v": 5.0,
@@ -2096,12 +2104,12 @@
 "n": 4
 },
 "mega-d-3-mk-7-k2-180-mcg-5-000-iu-now-foods-120-capsule": {
-"v": 5.0,
-"n": 32
+"v": 4.97,
+"n": 37
 },
 "mega-d3-mk7-now-foods": {
-"v": 5.0,
-"n": 32
+"v": 4.97,
+"n": 37
 },
 "mega-epa-dha-life-extension": {
 "v": 5.0,
@@ -2173,7 +2181,7 @@
 },
 "methyl-b-12-5000-mcg-methyl-folate-jarrow-formulas-60-drajeuri": {
 "v": 5.0,
-"n": 26
+"n": 37
 },
 "methyl-b-12-methylcobalamin-1000-mcg-jarrow-formulas-100-drajeuri": {
 "v": 5.0,
@@ -2201,7 +2209,7 @@
 },
 "methyl-b12-methyl-folate-jarrow-formulas": {
 "v": 5.0,
-"n": 26
+"n": 37
 },
 "methyl-b12-with-folate-5000mcg-now-foods": {
 "v": 5.0,
@@ -2209,7 +2217,7 @@
 },
 "methyl-folate-5-mthf-1000-mcg-jarrow-formulas-100-capsule": {
 "v": 5.0,
-"n": 20
+"n": 29
 },
 "methyl-folate-5-mthf-now-foods": {
 "v": 4.94,
@@ -2217,7 +2225,7 @@
 },
 "methyl-folate-jarrow-formulas": {
 "v": 5.0,
-"n": 20
+"n": 29
 },
 "methyl-folate-methyl-b12-osavi-120-capsule": {
 "v": 5.0,
@@ -2516,8 +2524,8 @@
 "n": 2
 },
 "oregano-oil-extract-150mg-swanson": {
-"v": 4.97,
-"n": 58
+"v": 4.95,
+"n": 63
 },
 "organic-spirulina-astaxanthin-swanson": {
 "v": 5.0,
@@ -2864,8 +2872,8 @@
 "n": 5
 },
 "saccharomyces-boulardii-mos-jarrow-formulas": {
-"v": 5.0,
-"n": 29
+"v": 4.95,
+"n": 41
 },
 "saccharomyces-boulardii-mos-swanson": {
 "v": 5.0,
@@ -2876,8 +2884,8 @@
 "n": 5
 },
 "saccharomyces-boulardii-plus-mos-5-billion-jarrow-formulas-180-capsule": {
-"v": 5.0,
-"n": 29
+"v": 4.95,
+"n": 41
 },
 "saffron-extract-88-5-mg-nutricost-240-capsule": {
 "v": 5.0,
@@ -2906,6 +2914,10 @@
 "saw-palmetto-berries-prostata-550mg-now-foods-250-capsule": {
 "v": 5.0,
 "n": 2
+},
+"saw-palmetto-extract-with-pumpkin-seed-oil-and-zinc-now-foods": {
+"v": 4.92,
+"n": 13
 },
 "saw-palmetto-palmier-pitic-540mg-swanson-250-capsule-sw910": {
 "v": 4.96,
@@ -3473,7 +3485,7 @@
 },
 "vitamin-b-complex-ostrovit": {
 "v": 5.0,
-"n": 1
+"n": 2
 },
 "vitamin-b100-now-foods": {
 "v": 5.0,
@@ -3513,7 +3525,7 @@
 },
 "vitamin-c-1000mg-ostrovit": {
 "v": 5.0,
-"n": 4
+"n": 11
 },
 "vitamin-c-1000mg-with-rose-hips-swanson": {
 "v": 5.0,
@@ -3552,8 +3564,8 @@
 "n": 1
 },
 "vitamin-d3-4000-iu-k2-100-mcg-ostrovit-100-tablete": {
-"v": 4.6,
-"n": 5
+"v": 4.82,
+"n": 11
 },
 "vitamin-d3-5000-iu-natures-way-240-softgels": {
 "v": 4.0,
@@ -3627,6 +3639,10 @@
 "v": 5.0,
 "n": 4
 },
+"vitamin-k2-mk-7-menachinona-100-mcg-osavi-120-softgels": {
+"v": 5.0,
+"n": 4
+},
 "vitamin-k2-mk4-100mcg-now-foods": {
 "v": 5.0,
 "n": 5
@@ -3636,6 +3652,10 @@
 "n": 23
 },
 "vitamin-k2-mk7-jarrow-formulas": {
+"v": 5.0,
+"n": 4
+},
+"vitamin-k2-mk7-osavi": {
 "v": 5.0,
 "n": 4
 },
