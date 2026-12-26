@@ -13,6 +13,9 @@ concurrency: { group: pages, cancel-in-progress: true }
 jobs:
   build:
     runs-on: ubuntu-latest
+    outputs:
+      blog_stale: ${{ steps.idx.outputs.blog_stale }}
+      blog_msg: ${{ steps.idx.outputs.blog_msg }}
     steps:
       - uses: actions/checkout@v4
       - name: Descarca catalogele
@@ -45,6 +48,7 @@ jobs:
               open("data/pv_failed", "w").write(str(e))
           E
       - name: Construieste indexul
+        id: idx
         run: |
           pip install -q snowballstemmer
           mkdir -p dist/so dist/pv
@@ -87,3 +91,29 @@ jobs:
     environment: { name: github-pages }
     steps:
       - uses: actions/deploy-pages@v4
+  # /blog blocat (ex. Cloudflare 403) de cel putin 2 zile: un singur issue deschis, ca sa nu treaca neobservat.
+  # Se inchide singur cand blogul se poate citi din nou.
+  blog-alert:
+    needs: [build, deploy]
+    if: always() && needs.build.result == 'success'
+    runs-on: ubuntu-latest
+    permissions:
+      issues: write
+    steps:
+      - env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+          STALE: ${{ needs.build.outputs.blog_stale }}
+          MSG: ${{ needs.build.outputs.blog_msg }}
+        run: |
+          T="Indexul blogului SO nu se mai actualizeaza din /blog"
+          N=$(gh issue list --state open --search "\"$T\" in:title" --json number --jq '.[0].number // empty')
+          if [ "$STALE" = "true" ]; then
+            if [ -z "$N" ]; then
+              gh issue create --title "$T" --body "$MSG Pana la reparare, rutina de blog adauga articolele noi in data/blog_manual.json."
+              echo "::error::$MSG"; exit 1
+            fi
+            echo "::warning::$MSG (issue #$N deja deschis)"
+          elif [ -n "$N" ]; then
+            gh issue close "$N" --comment "Blogul se citeste din nou din GitHub Actions; indexul se actualizeaza normal."
+          fi

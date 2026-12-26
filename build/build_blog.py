@@ -12,9 +12,17 @@ Cu indexul de produse dat, scrie si blog-pr.json pentru pagina articolului:
   Produsele vin din linkurile din articol si din componentele de produse ale articolului (in ordine),
   apoi, pana la 8, din produsele in stoc care au cuvantul cheie in nume (cele cu mai multe recenzii primele).
 Daca site-ul nu raspunde, se pastreaza indexul publicat anterior (fisierul nu se suprascrie gol).
+
+Articolele din data/blog_manual.json (adaugate de rutina care publica articolul, din Chrome) intra mereu in index,
+si cand /blog e inca in cache, si cand Cloudflare blocheaza robotul (403). Formatul unui articol:
+  {"u", "t", "img", "x", "d", "m", "c", "cs", "links": [adresele din corpul articolului, in ordine]}
+Cand /blog nu se poate citi de cel putin 2 zile (campul "live" din blog.json), scriptul pune blog_stale=true
+in GITHUB_OUTPUT, iar workflow-ul deschide un issue.
 """
+import datetime
 import html
 import json
+import os
 import re
 import sys
 import time
@@ -24,6 +32,8 @@ import urllib.request
 
 BASE = "https://www.suplimenteoriginale.ro"
 PREV = "https://suplimenteoriginale-stack.github.io/cautare-launcher/so/blog.json"
+MANUAL = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "data", "blog_manual.json")
+STALE_DAYS = 2
 UA = {"User-Agent": "Mozilla/5.0 (compatible; so-blog-index/1.0)"}
 
 
@@ -197,7 +207,46 @@ def build_pr(posts, idx_path, dst):
     print(len(out), "articole,", len(prods), "produse ->", dst)
 
 
+def load_manual():
+    """Articolele adaugate de mana (data/blog_manual.json), cu linkurile din corp pentru blog-pr.json."""
+    try:
+        data = json.load(open(MANUAL, encoding="utf-8"))
+    except FileNotFoundError:
+        return []
+    out = []
+    for p in data.get("posts", []):
+        p = dict(p)
+        if not p.get("u") or not p.get("t"):
+            continue
+        p["_links"] = list(p.pop("links", []) or [])
+        p["x"] = cut(p.get("x"))
+        for k, v in (("img", ""), ("x", ""), ("d", ""), ("m", 0), ("c", "")):
+            p.setdefault(k, v)
+        p.setdefault("cs", slug(p["c"]) if p.get("c") else "")
+        out.append(p)
+    return out
+
+
+def set_output(**kw):
+    path = os.environ.get("GITHUB_OUTPUT")
+    if not path:
+        return
+    with open(path, "a", encoding="utf-8") as f:
+        for k, v in kw.items():
+            f.write("%s=%s\n" % (k, str(v).replace("\n", " ")))
+
+
+def days_since(d):
+    try:
+        return (datetime.date.today() - datetime.date.fromisoformat(d[:10])).days
+    except (TypeError, ValueError):
+        return 999
+
+
 def main(dst, idx_path=None, pr_dst=None):
+    today = time.strftime("%Y-%m-%d")
+    manual = load_manual()
+    error = ""
     try:
         posts = list_posts()
         if len(posts) < 5:
@@ -209,6 +258,11 @@ def main(dst, idx_path=None, pr_dst=None):
                 print("::warning::", p["u"], e)
                 p.update({"d": "", "m": 0, "c": "", "cs": ""})
             time.sleep(0.3)
+        have = {p["u"] for p in posts}
+        extra = [p for p in manual if p["u"] not in have]
+        if extra:
+            print(len(extra), "articole din blog_manual.json (lipsesc inca din /blog)")
+        posts += extra
         posts.sort(key=lambda p: p.get("d") or "", reverse=True)
         if idx_path and pr_dst:
             try:
@@ -217,17 +271,48 @@ def main(dst, idx_path=None, pr_dst=None):
                 print("::warning::blog-pr.json nu s-a putut construi:", e)
         for p in posts:
             p.pop("_links", None)
-        out = {"updated": time.strftime("%Y-%m-%d"), "posts": posts}
+        out = {"updated": today, "live": today, "posts": posts}
     except Exception as e:
+        error = str(e)
         print("::warning::Blog indisponibil (", e, "), se pastreaza indexul publicat")
         out = json.loads(get(PREV))
+        out.setdefault("live", out.get("updated", ""))
+        prev_pr = None
         if pr_dst:
             try:
-                open(pr_dst, "w", encoding="utf-8").write(get(PREV.replace("blog.json", "blog-pr.json")))
+                prev_pr = json.loads(get(PREV.replace("blog.json", "blog-pr.json")))
             except Exception as e2:
                 print("::warning::nici blog-pr.json anterior nu e disponibil:", e2)
+        have = {p["u"] for p in out.get("posts", [])}
+        extra = [p for p in manual if p["u"] not in have]
+        if extra:
+            print(len(extra), "articole adaugate din blog_manual.json")
+            if idx_path and pr_dst:
+                try:
+                    build_pr(extra, idx_path, pr_dst + ".manual")
+                    add = json.load(open(pr_dst + ".manual", encoding="utf-8"))
+                    os.remove(pr_dst + ".manual")
+                    prev_pr = prev_pr or {"posts": {}, "prods": {}}
+                    prev_pr.setdefault("posts", {}).update(add["posts"])
+                    prev_pr.setdefault("prods", {}).update(add["prods"])
+                    prev_pr["updated"] = today
+                except Exception as e3:
+                    print("::warning::blog-pr.json: articolele manuale nu s-au putut adauga:", e3)
+            for p in extra:
+                p.pop("_links", None)
+            out["posts"] = extra + out.get("posts", [])
+            out["posts"].sort(key=lambda p: p.get("d") or "", reverse=True)
+            out["updated"] = today
+        if pr_dst and prev_pr is not None:
+            json.dump(prev_pr, open(pr_dst, "w", encoding="utf-8"), ensure_ascii=False, separators=(",", ":"))
     json.dump(out, open(dst, "w", encoding="utf-8"), ensure_ascii=False, separators=(",", ":"))
     print(len(out["posts"]), "articole ->", dst)
+    stale = bool(error) and days_since(out.get("live")) >= STALE_DAYS
+    msg = ("/blog nu se poate citi din GitHub Actions din %s (%s). Articolele noi intra in index doar prin "
+           "data/blog_manual.json." % (out.get("live") or "?", error)) if stale else ""
+    if stale:
+        print("::error::" + msg)
+    set_output(blog_stale="true" if stale else "false", blog_msg=msg)
 
 
 if __name__ == "__main__":
