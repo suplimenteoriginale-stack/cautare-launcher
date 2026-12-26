@@ -2,6 +2,30 @@
   "nota": "Articole adaugate de rutina care publica pe blog (din Chrome, care trece de Cloudflare). build_blog.py le pune in blog.json / blog-pr.json si cand /blog da 403 sau e inca in cache. Cel mai nou primul.",
   "posts": [
     {
+      "u": "https://www.suplimenteoriginale.ro/blog/lactobacillus-beneficii-doza-cand-se-ia-contraindicatii.html",
+      "t": "Lactobacillus: beneficii, doză, când se ia și contraindicații",
+      "img": "https://gomagcdn.ro/domains/suplimenteoriginale.ro/files/files/lactobacillus-beneficii-doza-cand-se-ia-contraindicatii.jpg",
+      "x": "Lactobacillus este numele sub care cunoaștem un grup mare de bacterii lactice, folosite în iaurt și în multe suplimente cu lactobacili. Efectele țin de tulpină, nu de numele de pe etichetă: cele mai solide date privesc diareea asociată antibioticelor, la anumite tulpini și doze de cel puțin 5…",
+      "d": "2026-12-26",
+      "m": 13,
+      "c": "Flora Intestinala",
+      "links": [
+        "https://www.suplimenteoriginale.ro/suplimente-lactobacillus",
+        "https://www.suplimenteoriginale.ro/suplimente-lactobacillus",
+        "https://www.suplimenteoriginale.ro/suplimente-saccharomyces-boulardii",
+        "https://www.suplimenteoriginale.ro/sistem-digestiv",
+        "https://www.suplimenteoriginale.ro/lactobacillus-rhamnosus-with-fos-swanson.html",
+        "https://www.suplimenteoriginale.ro/lactobacillus-plantarum-swanson.html",
+        "https://www.suplimenteoriginale.ro/lactobacillus-reuteri-plus-swanson.html",
+        "https://www.suplimenteoriginale.ro/prolacto-acidophilus-swanson.html",
+        "https://www.suplimenteoriginale.ro/acidophilus-4x6-probiotice-now-foods.html",
+        "https://www.suplimenteoriginale.ro/blog/imunitate-6-suplimente-comparate-cum-le-alegi.html",
+        "https://www.suplimenteoriginale.ro/blog/vitamina-d-beneficii-doza-cand-se-ia-contraindicatii.html",
+        "https://www.suplimenteoriginale.ro/blog/zinc-beneficii-doza-cand-se-ia-contraindicatii.html",
+        "https://www.suplimenteoriginale.ro/suplimente-lactobacillus"
+      ]
+    },
+    {
       "u": "https://www.suplimenteoriginale.ro/blog/vitamina-k-beneficii-doza-cand-se-ia-contraindicatii.html",
       "t": "Vitamina K: beneficii, doză, când se ia și contraindicații",
       "img": "https://gomagcdn.ro/domains/suplimenteoriginale.ro/files/files/vitamina-k-beneficii-doza-cand-se-ia-contraindicatii-v2.jpg",
