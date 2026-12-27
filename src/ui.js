@@ -175,12 +175,7 @@
     opts = opts || {};
     load().then(function () { if (isOpen()) render(); });
     config().then(function () {
-      build();
-      if (!isOpen()) {
-        root.classList.add('ofs-open');
-        document.documentElement.style.overflow = 'hidden';
-        if (!opts.fromHash) { try { history.pushState({ ofs: 1 }, '', hashFor(q || '', opts.mode)); histPushed = true; } catch (e) {} }
-      }
+      show(q, opts);
       el.input.value = q || '';
       st.q = q || ''; st.F = newF(); st.sort = 0; st.skipGuided = false;
       st.mode = opts.mode === 'results' && st.q.trim() ? 'results' : (st.q.trim() ? 'suggest' : 'initial');
@@ -188,6 +183,14 @@
       render();
       setTimeout(function () { el.input.focus(); var n = el.input.value.length; try { el.input.setSelectionRange(n, n); } catch (e) {} }, 30);
     });
+  }
+  // afiseaza fereastra imediat (sincron); open() completeaza apoi continutul
+  function show(q, opts) {
+    build();
+    if (isOpen()) return;
+    root.classList.add('ofs-open');
+    document.documentElement.style.overflow = 'hidden';
+    if (!opts.fromHash) { try { history.pushState({ ofs: 1 }, '', hashFor(q || '', opts.mode)); histPushed = true; } catch (e) {} }
   }
   function close(fromPop) {
     if (!isOpen()) return;
@@ -547,12 +550,20 @@
   /* ---------- legatura cu bara de cautare a site-ului ---------- */
   function trig(t) { return CFG ? CFG.trigger : SCRIPT.getAttribute('data-ofs-trigger'); }
   function matches(t) { var s = trig(); return s && t && t.matches && t.matches(s); }
+  function isTouch() { try { return matchMedia('(hover: none) and (pointer: coarse)').matches; } catch (x) { return false; } }
   function hook(e) {
     if (!matches(e.target)) return;
     e.preventDefault(); if (e.stopPropagation) e.stopPropagation();
     origInput = e.target; var v = e.target.value || '';
-    try { e.target.blur(); } catch (x) {}
-    open(v, { mode: v.trim() ? 'results' : 'initial' });
+    var opts = { mode: v.trim() ? 'results' : 'initial' };
+    // pe telefon: mutam focusul pe bara lansatorului chiar in evenimentul atingerii,
+    // altfel iOS/Android nu mai deschid tastatura (focus() intarziat nu e permis)
+    if (CFG && isTouch()) {
+      try { show(v, opts); el.input.value = v; el.input.focus(); } catch (x) {}
+    } else {
+      try { e.target.blur(); } catch (x) {}
+    }
+    open(v, opts);
   }
   function init() {
     load();
