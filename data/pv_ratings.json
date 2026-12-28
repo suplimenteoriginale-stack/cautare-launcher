@@ -263,6 +263,10 @@
 "v": 5.0,
 "n": 12
 },
+"ashwagandha-extract-gummies-osavi": {
+"v": 5.0,
+"n": 6
+},
 "ashwagandha-extract-now-foods": {
 "v": 5.0,
 "n": 12
@@ -270,6 +274,14 @@
 "ashwagandha-jarrow-formulas": {
 "v": 5.0,
 "n": 7
+},
+"ashwagandha-ksm-66-200-mg-osavi-120-capsule": {
+"v": 5.0,
+"n": 4
+},
+"ashwagandha-ksm-66-osavi": {
+"v": 5.0,
+"n": 4
 },
 "ashwagandha-root-450mg-swanson": {
 "v": 5.0,
@@ -863,6 +875,10 @@
 "v": 5.0,
 "n": 2
 },
+"collagen-peptides-hair-skin-nails-osavi": {
+"v": 5.0,
+"n": 11
+},
 "collagen-peptides-hydrolyzed-osavi": {
 "v": 5.0,
 "n": 6
@@ -1052,7 +1068,7 @@
 "n": 3
 },
 "cystone-tractul-urinar-himalaya": {
-"v": 4.98,
+"v": 4.99,
 "n": 138
 },
 "d-mannose-500mg-now-foods": {
@@ -1461,7 +1477,7 @@
 },
 "glucosamine-chondroitin-msm-swanson": {
 "v": 5.0,
-"n": 16
+"n": 21
 },
 "glucosamine-chondroitin-msm-with-optimsm-doctors-best": {
 "v": 5.0,
@@ -1486,6 +1502,10 @@
 "glutathione-glutation-500-mg-now-foods-60-capsule": {
 "v": 4.95,
 "n": 21
+},
+"glutathione-lipomicel-matrix-natural-factors": {
+"v": 4.78,
+"n": 9
 },
 "glutathione-now-foods": {
 "v": 4.95,
@@ -1709,11 +1729,15 @@
 },
 "koflet-h-durere-in-gat-himalaya-12-drajeuri-ginger": {
 "v": 5.0,
-"n": 3
+"n": 6
+},
+"koflet-h-durere-in-gat-himalaya-12-drajeuri-lemon": {
+"v": 5.0,
+"n": 6
 },
 "koflet-himalaya": {
 "v": 5.0,
-"n": 3
+"n": 6
 },
 "krill-oil-neptune-500mg-now-foods": {
 "v": 4.6,
@@ -2031,6 +2055,10 @@
 "v": 5.0,
 "n": 1
 },
+"magnesium-citrate-b6-ostrovit": {
+"v": 4.92,
+"n": 13
+},
 "magnesium-citrate-now-foods": {
 "v": 5.0,
 "n": 19
@@ -2057,7 +2085,7 @@
 },
 "magnesium-glycinate-ostrovit": {
 "v": 5.0,
-"n": 7
+"n": 9
 },
 "magnesium-lysinate-glycinate-doctors-best": {
 "v": 5.0,
@@ -2103,6 +2131,10 @@
 "v": 5.0,
 "n": 2
 },
+"marine-collagen-osavi": {
+"v": 5.0,
+"n": 7
+},
 "marine-collagen-peptides-swanson": {
 "v": 5.0,
 "n": 9
@@ -2110,6 +2142,14 @@
 "mct-oil-1000mg-now-foods": {
 "v": 4.5,
 "n": 4
+},
+"mct-oil-acizi-grași-cu-lanț-mediu-1000-mg-osavi-60-softgels": {
+"v": 5.0,
+"n": 9
+},
+"mct-oil-osavi": {
+"v": 5.0,
+"n": 9
 },
 "mega-d-3-mk-7-k2-180-mcg-5-000-iu-now-foods-120-capsule": {
 "v": 4.97,
@@ -2487,6 +2527,18 @@
 "v": 5.0,
 "n": 10
 },
+"omega-3-6-9-flaxseed-oil-1000-mg-osavi-60-softgels": {
+"v": 5.0,
+"n": 11
+},
+"omega-3-6-9-flaxseed-oil-osavi": {
+"v": 5.0,
+"n": 11
+},
+"omega-3-6-9-ostrovit-90-capsule": {
+"v": 5.0,
+"n": 7
+},
 "omega-3-acizi-grasi-esentiali-1000-mg-now-foods-500-softgels": {
 "v": 5.0,
 "n": 28
@@ -2621,19 +2673,19 @@
 },
 "pasta-de-dinti-active-white-gum-expert-himalaya-herbal-75-ml": {
 "v": 5.0,
-"n": 1
+"n": 3
 },
 "pasta-de-dinti-complete-care-herbal-himalaya-herbal-75-ml": {
 "v": 5.0,
-"n": 1
+"n": 3
 },
 "pasta-de-dinti-mint-fresh-gum-expert-himalaya-herbal-75-ml": {
 "v": 5.0,
-"n": 1
+"n": 3
 },
 "pasta-de-dinti-sparkly-white-gum-expert-himalaya-herbal-75-ml": {
 "v": 5.0,
-"n": 1
+"n": 3
 },
 "pau-d-arco-500mg-swanson": {
 "v": 5.0,
@@ -2817,11 +2869,11 @@
 },
 "quercetin-with-bromelain-osavi-120-capsule": {
 "v": 5.0,
-"n": 2
+"n": 3
 },
 "quercetin-with-bromelain-osavi-60-capsule": {
 "v": 5.0,
-"n": 2
+"n": 3
 },
 "red-mineral-algae-aquamin-now-foods": {
 "v": 4.5,
@@ -2897,7 +2949,7 @@
 },
 "rumalaya-gel-himalaya": {
 "v": 5.0,
-"n": 3
+"n": 6
 },
 "rutin-vitamina-p-450mg-now-foods": {
 "v": 5.0,
@@ -3516,8 +3568,8 @@
 "n": 1
 },
 "vitamin-b-12-methylcobalamin-2500-mcg-swanson-60-tablete-swu783": {
-"v": 4.95,
-"n": 19
+"v": 4.88,
+"n": 24
 },
 "vitamin-b-complex-ostrovit": {
 "v": 5.0,
@@ -3528,8 +3580,8 @@
 "n": 1
 },
 "vitamin-b12-5000mcg-swanson": {
-"v": 4.95,
-"n": 19
+"v": 4.88,
+"n": 24
 },
 "vitamin-b12-methylcobalamin-1000-mcg-natural-factors-180-tablete": {
 "v": 5.0,
@@ -3599,9 +3651,17 @@
 "v": 4.0,
 "n": 1
 },
+"vitamin-d3-2000-iu-osavi-120-softgels": {
+"v": 5.0,
+"n": 10
+},
 "vitamin-d3-4000-iu-k2-100-mcg-ostrovit-100-tablete": {
 "v": 4.82,
 "n": 11
+},
+"vitamin-d3-4000-iu-osavi-60-softgels": {
+"v": 5.0,
+"n": 10
 },
 "vitamin-d3-5000-iu-natures-way-240-softgels": {
 "v": 4.0,
@@ -3646,6 +3706,10 @@
 "vitamin-d3-natures-way": {
 "v": 4.0,
 "n": 1
+},
+"vitamin-d3-osavi": {
+"v": 5.0,
+"n": 10
 },
 "vitamin-d3-puritans-pride": {
 "v": 5.0,
@@ -3705,11 +3769,11 @@
 },
 "vitamina-a-10000-iu-now-foods": {
 "v": 5.0,
-"n": 8
+"n": 9
 },
 "vitamina-a-25-000-iu-now-foods-100-softgels": {
 "v": 5.0,
-"n": 8
+"n": 9
 },
 "vitamina-b-6-piridoxina-100mg-now-foods-250-capsule": {
 "v": 5.0,
@@ -3778,6 +3842,10 @@
 "vitamina-d3-2000-iu-now-foods-240-softgels": {
 "v": 5.0,
 "n": 87
+},
+"vitamina-d3-2000-iu-osavi-60-softgels": {
+"v": 5.0,
+"n": 10
 },
 "vitamina-d3-400ui-swanson": {
 "v": 5.0,
