@@ -2,6 +2,28 @@
   "nota": "Articole adaugate de rutina care publica pe blog (din Chrome, care trece de Cloudflare). build_blog.py le pune in blog.json / blog-pr.json si cand /blog da 403 sau e inca in cache. Cel mai nou primul.",
   "posts": [
     {
+      "u": "https://www.suplimenteoriginale.ro/blog/vitamina-b6-beneficii-doza-cand-se-ia-contraindicatii.html",
+      "t": "Vitamina B6: beneficii, doză, când se ia și contraindicații",
+      "img": "https://gomagcdn.ro/domains/suplimenteoriginale.ro/files/files/vitamina-b6-beneficii-doza-cand-se-ia-contraindicatii.jpg",
+      "x": "Vitamina B6 este o vitamină solubilă în apă de care organismul are nevoie zilnic, în cantități mici: EFSA recomandă 1,7 mg pe zi pentru bărbați și 1,6 mg pentru femei. Se găsește în năut, pește, carne de pasăre, cartofi și banane, dar și în suplimente cu vitamina B6…",
+      "d": "2026-12-28",
+      "m": 14,
+      "c": "Vitamine si Minerale",
+      "links": [
+        "https://www.suplimenteoriginale.ro/suplimente-vitamina-b6",
+        "https://www.suplimenteoriginale.ro/suplimente-vitamina-b6",
+        "https://www.suplimenteoriginale.ro/vitamina-b6-now-foods.html",
+        "https://www.suplimenteoriginale.ro/p-5-p-pyridoxal-5-phosphate-50mg-now-foods.html",
+        "https://www.suplimenteoriginale.ro/p5p-swanson.html",
+        "https://www.suplimenteoriginale.ro/magnesium-citrate-b6-ostrovit.html",
+        "https://www.suplimenteoriginale.ro/vitamine",
+        "https://www.suplimenteoriginale.ro/magneziu",
+        "https://www.suplimenteoriginale.ro/blog/magneziu-beneficii-doza-cand-se-ia-contraindicatii.html",
+        "https://www.suplimenteoriginale.ro/blog/vitamina-b12-beneficii-doza-cand-se-ia-contraindicatii.html",
+        "https://www.suplimenteoriginale.ro/suplimente-vitamina-b6"
+      ]
+    },
+    {
       "u": "https://www.suplimenteoriginale.ro/blog/lactobacillus-beneficii-doza-cand-se-ia-contraindicatii.html",
       "t": "Lactobacillus: beneficii, doză, când se ia și contraindicații",
       "img": "https://gomagcdn.ro/domains/suplimenteoriginale.ro/files/files/lactobacillus-beneficii-doza-cand-se-ia-contraindicatii.jpg",
