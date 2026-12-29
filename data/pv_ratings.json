@@ -523,6 +523,10 @@
 "v": 5.0,
 "n": 1
 },
+"boron-articulații-și-oase-3-mg-osavi-120-capsule": {
+"v": 5.0,
+"n": 5
+},
 "boron-bor-mineral-3-mg-now-foods-250-capsule": {
 "v": 5.0,
 "n": 6
@@ -534,6 +538,10 @@
 "boron-mineral-now-foods": {
 "v": 5.0,
 "n": 6
+},
+"boron-osavi": {
+"v": 5.0,
+"n": 5
 },
 "boswellia-extract-now-foods": {
 "v": 5.0,
@@ -614,6 +622,10 @@
 "c-1000-vitamina-c-susteined-release-now-foods": {
 "v": 5.0,
 "n": 6
+},
+"c-1000-vitamina-c-with-rose-hips-bioflavonoids-now-foods-250-tablete": {
+"v": 4.71,
+"n": 7
 },
 "c-1000-with-rose-hips-and-bioflavonoids-now-foods": {
 "v": 4.71,
@@ -748,8 +760,8 @@
 "n": 27
 },
 "chelated-zinc-glycinate-swanson": {
-"v": 5.0,
-"n": 10
+"v": 4.97,
+"n": 36
 },
 "chewyzymes-now-foods": {
 "v": 5.0,
@@ -935,25 +947,29 @@
 "v": 5.0,
 "n": 9
 },
+"coq10-10-mg-swanson-100-capsule-sw857": {
+"v": 4.96,
+"n": 25
+},
 "coq10-100mg-swanson": {
 "v": 5.0,
 "n": 3
 },
 "coq10-coenzima-q10-100mg-swanson-100-softgels-swu561": {
 "v": 5.0,
-"n": 11
+"n": 12
 },
 "coq10-coenzima-q10-100mg-swanson-50-softgels-swu560": {
 "v": 5.0,
-"n": 11
+"n": 12
 },
 "coq10-coenzima-q10-200-mg-swanson-30-capsule-swu034": {
 "v": 5.0,
-"n": 11
+"n": 12
 },
 "coq10-coenzima-q10-200-mg-swanson-90-capsule-swu035": {
 "v": 5.0,
-"n": 11
+"n": 12
 },
 "coq10-coenzima-q10-200mg-now-foods-60-capsule": {
 "v": 5.0,
@@ -1324,12 +1340,12 @@
 "n": 1
 },
 "folate-5-methyltetrahydrofolic-acid-800mcg-swanson": {
-"v": 5.0,
-"n": 17
+"v": 4.91,
+"n": 45
 },
 "folate-5-methyltetrahydrofolic-acid-800mcg-swanson-30-capsule-swu714": {
-"v": 5.0,
-"n": 17
+"v": 4.91,
+"n": 45
 },
 "full-spectrum-boswellia-and-curcumin-swanson": {
 "v": 4.94,
@@ -1495,6 +1511,10 @@
 "v": 5.0,
 "n": 11
 },
+"glucozamina-condroitina-si-msm-articulatii-now-foods-180-capsule": {
+"v": 4.5,
+"n": 2
+},
 "glutathione-cysteine-c-life-extension": {
 "v": 5.0,
 "n": 2
@@ -1527,6 +1547,10 @@
 "v": 5.0,
 "n": 5
 },
+"glycine-1000-mg-osavi-60-capsule": {
+"v": 4.92,
+"n": 12
+},
 "glycine-1000mg-life-extension": {
 "v": 5.0,
 "n": 2
@@ -1534,6 +1558,10 @@
 "glycine-1000mg-now-foods": {
 "v": 5.0,
 "n": 6
+},
+"glycine-osavi": {
+"v": 4.92,
+"n": 12
 },
 "glycine-pure-powder-now-foods": {
 "v": 5.0,
@@ -2048,6 +2076,10 @@
 "n": 74
 },
 "magnesium-citrate-133-mg-now-foods-240-capsule": {
+"v": 5.0,
+"n": 19
+},
+"magnesium-citrate-133-mg-now-foods-240-capsule-1": {
 "v": 5.0,
 "n": 19
 },
@@ -2639,6 +2671,10 @@
 "v": 5.0,
 "n": 2
 },
+"panax-ginseng-asian-ginseng-500mg-now-foods-250-capsule": {
+"v": 5.0,
+"n": 2
+},
 "pancreatin-10x-200mg-now-foods": {
 "v": 5.0,
 "n": 14
@@ -2755,6 +2791,10 @@
 "v": 5.0,
 "n": 3
 },
+"prebiotic-bifido-boost-powder-now-foods": {
+"v": 5.0,
+"n": 1
+},
 "prebiotic-xos-gos-jarrow-formulas": {
 "v": 5.0,
 "n": 7
@@ -2804,12 +2844,12 @@
 "n": 3
 },
 "progesterone-from-wild-yam-balancing-skin-cream-now-foods-85-g": {
-"v": 5.0,
-"n": 1
+"v": 4.76,
+"n": 38
 },
 "progesterone-from-wild-yam-skin-cream-now-foods": {
-"v": 5.0,
-"n": 1
+"v": 4.76,
+"n": 38
 },
 "propolis-extract-1500mg-now-foods": {
 "v": 4.83,
@@ -2988,8 +3028,8 @@
 "n": 17
 },
 "sarsaparilla-root-swanson": {
-"v": 3.0,
-"n": 1
+"v": 5.0,
+"n": 6
 },
 "saw-palmetto-540mg-swanson": {
 "v": 4.96,
@@ -3364,6 +3404,10 @@
 "n": 18
 },
 "tudca-acid-tauroursodeoxicolic-250-mg-nutricost-60-capsule": {
+"v": 5.0,
+"n": 1
+},
+"tudca-nutricost": {
 "v": 5.0,
 "n": 1
 },
@@ -3980,6 +4024,10 @@
 "n": 27
 },
 "zinc-picolinate-50mg-now-foods-120-capsule": {
+"v": 5.0,
+"n": 9
+},
+"zinc-picolinate-osavi": {
 "v": 5.0,
 "n": 9
 },
