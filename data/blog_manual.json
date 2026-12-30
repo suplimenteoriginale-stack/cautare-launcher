@@ -2,6 +2,32 @@
   "nota": "Articole adaugate de rutina care publica pe blog (din Chrome, care trece de Cloudflare). build_blog.py le pune in blog.json / blog-pr.json si cand /blog da 403 sau e inca in cache. Cel mai nou primul.",
   "posts": [
     {
+      "u": "https://www.suplimenteoriginale.ro/blog/sanatatea-inimii-6-suplimente-comparate-cum-le-alegi.html",
+      "t": "Sănătatea inimii: 6 suplimente comparate și cum le alegi",
+      "img": "https://gomagcdn.ro/domains/suplimenteoriginale.ro/files/files/sanatatea-inimii-6-suplimente-comparate-cum-le-alegi.jpg",
+      "x": "Pentru suplimentele pentru sănătatea inimii și colesterol, Uniunea Europeană permite afirmații de sănătate doar pentru câțiva nutrienți: EPA și DHA din omega 3, sterolii vegetali, potasiul și vitaminele B implicate în metabolismul homocisteinei. Coenzima Q10 și usturoiul sunt foarte căutate, dar nu…",
+      "d": "2026-12-30",
+      "m": 13,
+      "c": "Nutrienti Esentiali",
+      "links": [
+        "https://www.suplimenteoriginale.ro/sanatatea-inimii-si-colesterol",
+        "https://www.suplimenteoriginale.ro/ultra-omega-3-now-foods.html",
+        "https://www.suplimenteoriginale.ro/plant-sterols-maximum-swanson.html",
+        "https://www.suplimenteoriginale.ro/homocysteine-formula-swanson.html",
+        "https://www.suplimenteoriginale.ro/potassium-osavi.html",
+        "https://www.suplimenteoriginale.ro/coq10-100mg-softgels-now-foods.html",
+        "https://www.suplimenteoriginale.ro/garlic-5000-now-foods.html",
+        "https://www.suplimenteoriginale.ro/blog/omega-3-beneficii-doza-cand-se-ia-contraindicatii.html",
+        "https://www.suplimenteoriginale.ro/blog/vitamina-b6-beneficii-doza-cand-se-ia-contraindicatii.html",
+        "https://www.suplimenteoriginale.ro/blog/vitamina-b12-beneficii-doza-cand-se-ia-contraindicatii.html",
+        "https://www.suplimenteoriginale.ro/sanatatea-inimii-si-colesterol",
+        "https://www.suplimenteoriginale.ro/omega-3",
+        "https://www.suplimenteoriginale.ro/coenzima-q10",
+        "https://www.suplimenteoriginale.ro/suplimente-potasiu",
+        "https://www.suplimenteoriginale.ro/suplimente-usturoi"
+      ]
+    },
+    {
       "u": "https://www.suplimenteoriginale.ro/blog/vitamina-b6-beneficii-doza-cand-se-ia-contraindicatii.html",
       "t": "Vitamina B6: beneficii, doză, când se ia și contraindicații",
       "img": "https://gomagcdn.ro/domains/suplimenteoriginale.ro/files/files/vitamina-b6-beneficii-doza-cand-se-ia-contraindicatii.jpg",
