@@ -404,12 +404,12 @@
 "n": 2
 },
 "berry-dophilus-kids-2-billion-cfu-now-foods-120-tablete-masticabile": {
-"v": 5.0,
-"n": 10
+"v": 4.97,
+"n": 40
 },
 "berry-dophilus-kids-now-foods": {
-"v": 5.0,
-"n": 10
+"v": 4.97,
+"n": 40
 },
 "beta-alanine-750mg-now-foods": {
 "v": 5.0,
@@ -2300,8 +2300,8 @@
 "n": 29
 },
 "methyl-folate-5-mthf-now-foods": {
-"v": 4.94,
-"n": 18
+"v": 4.95,
+"n": 19
 },
 "methyl-folate-jarrow-formulas": {
 "v": 5.0,
@@ -2318,6 +2318,10 @@
 "milk-thistle-extract-silymarin-puritans-pride": {
 "v": 5.0,
 "n": 1
+},
+"milk-thistle-nutricost": {
+"v": 4.96,
+"n": 26
 },
 "mineral-citrate-complex-swanson": {
 "v": 5.0,
@@ -2884,8 +2888,8 @@
 "n": 1
 },
 "pumpkin-seed-oil-1000mg-swanson": {
-"v": 4.85,
-"n": 20
+"v": 4.86,
+"n": 44
 },
 "pumpkin-seed-oil-ulei-seminte-dovleac-now-foods": {
 "v": 5.0,
@@ -3028,8 +3032,8 @@
 "n": 17
 },
 "sarsaparilla-root-swanson": {
-"v": 5.0,
-"n": 6
+"v": 4.71,
+"n": 7
 },
 "saw-palmetto-540mg-swanson": {
 "v": 4.96,
@@ -3816,6 +3820,10 @@
 "n": 9
 },
 "vitamina-a-25-000-iu-now-foods-100-softgels": {
+"v": 5.0,
+"n": 9
+},
+"vitamina-a-25-000-iu-now-foods-250-softgels": {
 "v": 5.0,
 "n": 9
 },
