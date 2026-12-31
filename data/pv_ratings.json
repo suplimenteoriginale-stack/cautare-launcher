@@ -171,6 +171,10 @@
 "v": 5.0,
 "n": 3
 },
+"alpha-gpc-double-wood-supplements": {
+"v": 5.0,
+"n": 11
+},
 "alpha-lipoic-acid-300mg-swanson": {
 "v": 5.0,
 "n": 28
@@ -214,6 +218,10 @@
 "andrographis-paniculata-400mg-swanson": {
 "v": 5.0,
 "n": 1
+},
+"apigenin-swanson": {
+"v": 4.76,
+"n": 25
 },
 "apple-cider-vinegar-now-foods": {
 "v": 5.0,
@@ -400,8 +408,8 @@
 "n": 1
 },
 "bergamot-extract-swanson": {
-"v": 5.0,
-"n": 2
+"v": 4.85,
+"n": 13
 },
 "berry-dophilus-kids-2-billion-cfu-now-foods-120-tablete-masticabile": {
 "v": 4.97,
@@ -532,8 +540,8 @@
 "n": 6
 },
 "boron-from-albion-boroganic-glycine-6mg-swanson": {
-"v": 5.0,
-"n": 3
+"v": 4.93,
+"n": 28
 },
 "boron-mineral-now-foods": {
 "v": 5.0,
@@ -759,6 +767,10 @@
 "v": 5.0,
 "n": 27
 },
+"chelated-copper-cupru-2mg-swanson-300-tablete-sw223": {
+"v": 4.56,
+"n": 27
+},
 "chelated-zinc-glycinate-swanson": {
 "v": 4.97,
 "n": 36
@@ -846,6 +858,10 @@
 "citrus-bioflavonoids-now-foods": {
 "v": 5.0,
 "n": 3
+},
+"ciuperca-coada-de-curcan-500-mg-double-wood-supplements": {
+"v": 5.0,
+"n": 4
 },
 "cla-extreme": {
 "v": 5.0,
@@ -1191,6 +1207,10 @@
 "v": 5.0,
 "n": 4
 },
+"dhea-100-mg-double-wood-supplements-180-capsule-x001xjehnt": {
+"v": 5.0,
+"n": 4
+},
 "dhea-nutricost": {
 "v": 5.0,
 "n": 1
@@ -1440,12 +1460,12 @@
 "n": 1
 },
 "garlic-oil-ulei-de-usturoi-1500mg-now-foods-100-softgels": {
-"v": 4.67,
-"n": 6
+"v": 4.79,
+"n": 14
 },
 "garlic-oil-ulei-de-usturoi-now-foods": {
-"v": 4.67,
-"n": 6
+"v": 4.79,
+"n": 14
 },
 "gasex-digestiv-himalaya": {
 "v": 4.96,
@@ -1916,8 +1936,8 @@
 "n": 12
 },
 "lactobacillus-plantarum-swanson": {
-"v": 5.0,
-"n": 1
+"v": 4.7,
+"n": 27
 },
 "lactobacillus-reuteri-plus-swanson": {
 "v": 5.0,
@@ -1992,8 +2012,8 @@
 "n": 4
 },
 "lutein-esters-bilberry-swanson": {
-"v": 5.0,
-"n": 6
+"v": 4.81,
+"n": 31
 },
 "lutein-luteina-10mg-now-foods-60-softgels": {
 "v": 4.5,
@@ -2151,6 +2171,10 @@
 "v": 5.0,
 "n": 9
 },
+"magneziu-citrat-400-mg-double-wood-supplements-180-capsule-x003amkus3": {
+"v": 5.0,
+"n": 9
+},
 "magtein-magnesium-threonate-now-foods": {
 "v": 5.0,
 "n": 16
@@ -2204,8 +2228,8 @@
 "n": 1
 },
 "melatonin-3mg-swanson": {
-"v": 5.0,
-"n": 9
+"v": 4.68,
+"n": 37
 },
 "melatonin-keep-sleep-ostrovit": {
 "v": 5.0,
@@ -2333,7 +2357,7 @@
 },
 "msm-1000-mg-swanson-120-tablete": {
 "v": 5.0,
-"n": 4
+"n": 5
 },
 "msm-1000mg-now-foods": {
 "v": 5.0,
@@ -2345,7 +2369,7 @@
 },
 "msm-joint-health-swanson": {
 "v": 5.0,
-"n": 4
+"n": 5
 },
 "msm-methylsulfonylmethane-1000mg-now-foods-240-capsule": {
 "v": 5.0,
@@ -2353,7 +2377,7 @@
 },
 "msm-sanatatea-articulatiilor-500-mg-swanson-250-capsule-sw653": {
 "v": 5.0,
-"n": 4
+"n": 5
 },
 "msm-with-optimsm-1500mg-doctors-best": {
 "v": 5.0,
@@ -2472,12 +2496,12 @@
 "n": 5
 },
 "natural-vitamin-k2-menachinona-mk-7-100mcg-swanson-30-softgels-swu672": {
-"v": 5.0,
-"n": 23
+"v": 4.94,
+"n": 31
 },
 "natural-vitamin-k2-menachinona-mk-7-200mcg-swanson-30-softgels-swu906": {
-"v": 5.0,
-"n": 23
+"v": 4.94,
+"n": 31
 },
 "natural-vitamin-k2-mk7-45mcg-doctors-best": {
 "v": 5.0,
@@ -2577,11 +2601,11 @@
 },
 "omega-3-acizi-grasi-esentiali-1000-mg-now-foods-500-softgels": {
 "v": 5.0,
-"n": 28
+"n": 36
 },
 "omega-3-acizi-grasi-esentiali-1000mg-now-foods-200-softgels": {
 "v": 5.0,
-"n": 28
+"n": 36
 },
 "omega-3-fish-oil-molecularly-distilled-1000-mg-osavi-120-softgels": {
 "v": 5.0,
@@ -2601,7 +2625,7 @@
 },
 "omega-3-now-foods": {
 "v": 5.0,
-"n": 28
+"n": 36
 },
 "omega-3-vegan-250-mg-dha-osavi-120-softgels": {
 "v": 5.0,
@@ -2660,16 +2684,16 @@
 "n": 1
 },
 "p-5-p-pyridoxal-5-phosphate-40-mg-swanson-60-capsule-swu1027": {
-"v": 5.0,
-"n": 1
+"v": 4.93,
+"n": 28
 },
 "p-5-p-pyridoxal-5-phosphate-50mg-now-foods": {
 "v": 5.0,
 "n": 9
 },
 "p5p-swanson": {
-"v": 5.0,
-"n": 1
+"v": 4.93,
+"n": 28
 },
 "panax-ginseng-500mg-now-foods": {
 "v": 5.0,
@@ -3056,8 +3080,8 @@
 "n": 52
 },
 "selenium-complex-200mcg-swanson": {
-"v": 5.0,
-"n": 17
+"v": 4.98,
+"n": 65
 },
 "selenium-now-foods": {
 "v": 5.0,
@@ -3425,11 +3449,11 @@
 },
 "turmeric-ashwagandha-ginseng-swanson": {
 "v": 5.0,
-"n": 122
+"n": 123
 },
 "turmeric-astragalus-gotu-kola-swanson": {
 "v": 5.0,
-"n": 122
+"n": 123
 },
 "turmeric-black-pepper-swanson": {
 "v": 4.96,
@@ -3441,15 +3465,15 @@
 },
 "turmeric-curcuma-longa-720mg-swanson": {
 "v": 5.0,
-"n": 122
+"n": 123
 },
 "turmeric-curcuma-longa-720mg-swanson-240-capsule-sw1075": {
 "v": 5.0,
-"n": 122
+"n": 123
 },
 "turmeric-curcuma-longa-720mg-swanson-30-capsule-sw1240": {
 "v": 5.0,
-"n": 122
+"n": 123
 },
 "turmeric-curcumin-extract-now-foods": {
 "v": 5.0,
@@ -3564,16 +3588,16 @@
 "n": 1
 },
 "ultra-omega-3-500mg-epa-250mg-dha-now-foods-180-softgels": {
-"v": 4.92,
-"n": 12
+"v": 4.93,
+"n": 45
 },
 "ultra-omega-3-now-foods": {
-"v": 4.92,
-"n": 12
+"v": 4.93,
+"n": 45
 },
 "ultra-omega-3-now-foods-fish-softgels": {
-"v": 4.92,
-"n": 12
+"v": 4.93,
+"n": 45
 },
 "ultra-omega-3d-with-vitamin-d3-now-foods": {
 "v": 5.0,
@@ -3796,8 +3820,8 @@
 "n": 5
 },
 "vitamin-k2-mk7-100mcg-swanson": {
-"v": 5.0,
-"n": 23
+"v": 4.94,
+"n": 31
 },
 "vitamin-k2-mk7-jarrow-formulas": {
 "v": 5.0,
@@ -3980,8 +4004,8 @@
 "n": 10
 },
 "zeaxanthin-swanson": {
-"v": 5.0,
-"n": 1
+"v": 4.71,
+"n": 7
 },
 "zinc-50mg-now-foods": {
 "v": 5.0,
