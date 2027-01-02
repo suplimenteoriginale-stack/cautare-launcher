@@ -228,16 +228,16 @@
 "n": 2
 },
 "apple-cider-vinegar-otet-cidru-de-mere-200-mg-swanson-120-tablete-swd036": {
-"v": 5.0,
-"n": 1
+"v": 4.92,
+"n": 13
 },
 "apple-cider-vinegar-otet-cidru-de-mere-625-mg-swanson-180-capsule-swu292": {
-"v": 5.0,
-"n": 1
+"v": 4.92,
+"n": 13
 },
 "apple-cider-vinegar-swanson": {
-"v": 5.0,
-"n": 1
+"v": 4.92,
+"n": 13
 },
 "arginine-citrulline-now-foods": {
 "v": 4.0,
@@ -399,6 +399,10 @@
 "v": 4.89,
 "n": 9
 },
+"berberine-hci-nutricost": {
+"v": 4.84,
+"n": 43
+},
 "berberine-ostrovit": {
 "v": 5.0,
 "n": 11
@@ -450,6 +454,10 @@
 "bioactive-complete-b-complex-life-extension": {
 "v": 5.0,
 "n": 1
+},
+"bioactive-folate-vitamin-b12-life-extension": {
+"v": 4.85,
+"n": 48
 },
 "biocell-collagen-hydrolyzed-type-2-now-foods": {
 "v": 5.0,
@@ -616,12 +624,12 @@
 "n": 6
 },
 "c-1000-vitamina-c-cu-bioflavonoide-100mg-now-foods-250-capsule": {
-"v": 5.0,
-"n": 12
+"v": 4.97,
+"n": 34
 },
 "c-1000-vitamina-c-cu-bioflavonoide-100mg-now-foods-30-capsule": {
-"v": 5.0,
-"n": 12
+"v": 4.97,
+"n": 34
 },
 "c-1000-vitamina-c-sustained-release-eliberare-prelungita-now-foods-250-tablete": {
 "v": 5.0,
@@ -728,12 +736,12 @@
 "n": 1
 },
 "cats-claw-500mg-swanson": {
-"v": 5.0,
-"n": 16
+"v": 4.95,
+"n": 38
 },
 "cats-claw-gheara-matei-500-mg-swanson-100-capsule-sw514-copy": {
-"v": 5.0,
-"n": 16
+"v": 4.95,
+"n": 38
 },
 "catuaba-bark-afrodisiac-swanson-120-capsule-swp015": {
 "v": 5.0,
@@ -1089,7 +1097,7 @@
 },
 "curcumin-phytosome-500mg-jarrow": {
 "v": 5.0,
-"n": 3
+"n": 17
 },
 "curcumin-phytosome-now-foods": {
 "v": 5.0,
@@ -1097,7 +1105,7 @@
 },
 "curcumin-phytosome-with-meriva-500-mg-jarrow-formulas-120-capsule": {
 "v": 5.0,
-"n": 3
+"n": 17
 },
 "cystone-tractul-urinar-himalaya": {
 "v": 4.99,
@@ -1152,8 +1160,8 @@
 "n": 20
 },
 "daily-b-complex-swanson-100-capsule-sw1855": {
-"v": 5.0,
-"n": 1
+"v": 4.85,
+"n": 33
 },
 "daily-vits-now-foods": {
 "v": 5.0,
@@ -1164,8 +1172,8 @@
 "n": 3
 },
 "damiana-leaves-510mg-swanson": {
-"v": 5.0,
-"n": 2
+"v": 4.57,
+"n": 7
 },
 "dandelion-root-500mg-now-foods": {
 "v": 5.0,
@@ -1343,6 +1351,10 @@
 "v": 4.0,
 "n": 1
 },
+"fenugreek-seed-swanson": {
+"v": 4.88,
+"n": 33
+},
 "fibro-essentials-swanson": {
 "v": 5.0,
 "n": 17
@@ -1387,6 +1399,10 @@
 "v": 5.0,
 "n": 2
 },
+"full-spectrum-maca-500-mg-swanson": {
+"v": 5.0,
+"n": 3
+},
 "full-spectrum-milk-thistle-500mg-swanson": {
 "v": 5.0,
 "n": 35
@@ -1396,8 +1412,8 @@
 "n": 35
 },
 "full-spectrum-muira-puama-root-400mg-swanson": {
-"v": 5.0,
-"n": 5
+"v": 4.89,
+"n": 9
 },
 "full-spectrum-saffron-swanson": {
 "v": 5.0,
@@ -2139,6 +2155,10 @@
 "v": 5.0,
 "n": 9
 },
+"magnesium-l-threonate-magtein-double-wood-supplements": {
+"v": 5.0,
+"n": 9
+},
 "magnesium-lysinate-glycinate-doctors-best": {
 "v": 5.0,
 "n": 10
@@ -2175,6 +2195,10 @@
 "v": 5.0,
 "n": 9
 },
+"magneziu-glicinat-double-wood-supplements-180-capsule": {
+"v": 5.0,
+"n": 10
+},
 "magtein-magnesium-threonate-now-foods": {
 "v": 5.0,
 "n": 16
@@ -2208,12 +2232,12 @@
 "n": 9
 },
 "mega-d-3-mk-7-k2-180-mcg-5-000-iu-now-foods-120-capsule": {
-"v": 4.97,
-"n": 37
+"v": 4.96,
+"n": 51
 },
 "mega-d3-mk7-now-foods": {
-"v": 4.97,
-"n": 37
+"v": 4.96,
+"n": 51
 },
 "mega-epa-dha-life-extension": {
 "v": 5.0,
@@ -2808,8 +2832,8 @@
 "n": 6
 },
 "potassium-citrate-99mg-swanson": {
-"v": 5.0,
-"n": 13
+"v": 4.96,
+"n": 54
 },
 "potassium-citrate-powder-ostrovit-200g": {
 "v": 5.0,
@@ -3185,7 +3209,7 @@
 },
 "spermidine-double-wood-supplements": {
 "v": 5.0,
-"n": 1
+"n": 9
 },
 "spirulina-certificata-organic-1000-mg-now-foods-120-tablete": {
 "v": 5.0,
@@ -3360,16 +3384,16 @@
 "n": 6
 },
 "trans-resveratrol-200mg-doctors-best": {
-"v": 5.0,
-"n": 3
+"v": 4.93,
+"n": 56
 },
 "trans-resveratrol-600-mg-doctors-best-60-capsule": {
-"v": 5.0,
-"n": 3
+"v": 4.93,
+"n": 56
 },
 "trans-resveratrol-with-resvinol-200-mg-doctors-best-60-capsule": {
-"v": 5.0,
-"n": 3
+"v": 4.93,
+"n": 56
 },
 "tri-3d-omega-now-foods": {
 "v": 5.0,
@@ -3876,8 +3900,8 @@
 "n": 7
 },
 "vitamina-c-1000": {
-"v": 5.0,
-"n": 12
+"v": 4.97,
+"n": 34
 },
 "vitamina-c-tamponata-sodium-ascorbate-powder-buffered-now-foods": {
 "v": 4.8,
