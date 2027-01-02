@@ -2,6 +2,30 @@
   "nota": "Articole adaugate de rutina care publica pe blog (din Chrome, care trece de Cloudflare). build_blog.py le pune in blog.json / blog-pr.json si cand /blog da 403 sau e inca in cache. Cel mai nou primul.",
   "posts": [
     {
+      "u": "https://www.suplimenteoriginale.ro/blog/ashwagandha-beneficii-doza-cand-se-ia-contraindicatii.html",
+      "t": "Ashwagandha: beneficii, doză, când se ia și contraindicații",
+      "img": "https://gomagcdn.ro/domains/suplimenteoriginale.ro/files/files/ashwagandha-beneficii-doza-cand-se-ia-contraindicatii.jpg",
+      "x": "Ashwagandha (Withania somnifera) este o plantă folosită de secole în medicina tradițională ayurvedică, iar astăzi apare în suplimente cu ashwagandha promovate pentru stres, anxietate și somn. Studiile de 6–8 săptămâni sugerează o scădere a stresului perceput, mai clară la 500–600 mg de extract…",
+      "d": "2027-01-02",
+      "m": 13,
+      "c": "Somn, Stres, Anxietate",
+      "links": [
+        "https://www.suplimenteoriginale.ro/ashwaganda",
+        "https://www.suplimenteoriginale.ro/blog/magneziu-beneficii-doza-cand-se-ia-contraindicatii.html",
+        "https://www.suplimenteoriginale.ro/blog/vitamina-b6-beneficii-doza-cand-se-ia-contraindicatii.html",
+        "https://www.suplimenteoriginale.ro/blog/somn-si-stres-6-suplimente-comparate-cum-le-alegi.html",
+        "https://www.suplimenteoriginale.ro/ashwaganda",
+        "https://www.suplimenteoriginale.ro/ksm-66-ashwagandha-now-foods.html",
+        "https://www.suplimenteoriginale.ro/ashwagandha-jarrow-formulas.html",
+        "https://www.suplimenteoriginale.ro/ashwagandha-ksm-66-osavi.html",
+        "https://www.suplimenteoriginale.ro/optimized-ashwagandha-extract-life-extension.html",
+        "https://www.suplimenteoriginale.ro/ashwagandha-root-extract-ostrovit.html",
+        "https://www.suplimenteoriginale.ro/plante-medicinale",
+        "https://www.suplimenteoriginale.ro/somn-stres-anxietate",
+        "https://www.suplimenteoriginale.ro/ashwaganda"
+      ]
+    },
+    {
       "u": "https://www.suplimenteoriginale.ro/blog/sanatatea-inimii-6-suplimente-comparate-cum-le-alegi.html",
       "t": "Sănătatea inimii: 6 suplimente comparate și cum le alegi",
       "img": "https://gomagcdn.ro/domains/suplimenteoriginale.ro/files/files/sanatatea-inimii-6-suplimente-comparate-cum-le-alegi.jpg",
